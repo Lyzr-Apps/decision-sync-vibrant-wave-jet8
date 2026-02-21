@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "risk_analysis": {
+      "agent_id": "6999580093fc697812ccaedd",
+      "name": "Risk Analysis Agent"
+    },
+    "cost_optimization": {
+      "agent_id": "69995800cfb4f05aa49ea8a1",
+      "name": "Cost Optimization Agent"
+    },
+    "architecture_strategy": {
+      "agent_id": "69995801938bc0103dbe0bdc",
+      "name": "Architecture Strategy Agent"
+    },
+    "decision_orchestrator": {
+      "agent_id": "69995828fc4ac560ff186435",
+      "name": "Decision Orchestrator"
+    },
+    "verification_pipeline": {
+      "agent_id": "699958297929f75fa2684e39",
+      "name": "Verification Pipeline Agent"
+    },
+    "alexa_controller": {
+      "agent_id": "69995829f43190cdde8496d2",
+      "name": "Alexa Cloud Controller Agent"
+    }
+  },
+  "schedule": {
+    "verification_pipeline": {
+      "schedule_id": "69995830399dfadeac37e1c1",
+      "agent_id": "699958297929f75fa2684e39",
+      "cron_expression": "*/30 * * * *",
+      "timezone": "UTC"
+    }
+  }
+}

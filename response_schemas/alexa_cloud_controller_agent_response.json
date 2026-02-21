@@ -1,0 +1,28 @@
+{
+  "agent_name": "Alexa Cloud Controller Agent",
+  "agent_id": "69995829f43190cdde8496d2",
+  "description": "Interprets natural language server commands from Alexa webhooks and executes cloud infrastructure actions (scale, deploy, rollback, health check)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_type": "string",
+    "service_name": "string",
+    "parameters": "string",
+    "execution_plan": "string",
+    "estimated_impact": "string",
+    "risk_level": "string",
+    "rollback_instructions": "string",
+    "requires_confirmation": "boolean"
+  },
+  "example_response": {
+    "action_type": "scale-up",
+    "service_name": "payment-service",
+    "parameters": "target_replicas: 8, region: us-east-1, min_healthy: 4",
+    "execution_plan": "1) Validate current replica count (4). 2) Pre-warm 4 new instances. 3) Register with load balancer. 4) Run health checks. 5) Enable traffic routing.",
+    "estimated_impact": "Zero downtime. Cost increase ~$200/day. 4 additional instances serving traffic within 5 minutes.",
+    "risk_level": "LOW",
+    "rollback_instructions": "Scale down to 4 replicas via: kubectl scale deployment payment-service --replicas=4",
+    "requires_confirmation": false
+  }
+}

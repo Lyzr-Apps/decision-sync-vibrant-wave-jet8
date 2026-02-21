@@ -1,0 +1,26 @@
+{
+  "agent_name": "Verification Pipeline Agent",
+  "agent_id": "699958297929f75fa2684e39",
+  "description": "Continuously verifies past decisions against current system state, flags degraded outcomes, and recommends rollbacks or adjustments",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "verification_status": "string",
+    "decision_summary": "string",
+    "health_assessment": "string",
+    "degradation_indicators": "string",
+    "corrective_actions": "string",
+    "evidence": "string",
+    "next_check_recommendation": "string"
+  },
+  "example_response": {
+    "verification_status": "DEGRADED",
+    "decision_summary": "Database migration from RDS to Aurora Serverless v2 completed 48 hours ago",
+    "health_assessment": "Overall system health at 92%. P99 latency increased 15% for write operations.",
+    "degradation_indicators": "Write latency P99 increased from 45ms to 52ms. Connection pool utilization at 85% (was 60%).",
+    "corrective_actions": "1) Increase Aurora ACU max capacity. 2) Review connection pooling configuration. 3) Monitor for next 24 hours before escalating.",
+    "evidence": "CloudWatch metrics show consistent latency increase since migration. No error rate increase detected.",
+    "next_check_recommendation": "Re-verify in 30 minutes. If write latency exceeds 60ms P99, escalate to CRITICAL status."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Architecture Strategy Agent",
+  "agent_id": "69995801938bc0103dbe0bdc",
+  "description": "Evaluates architectural patterns, scalability implications, best practices, and long-term technical debt using current industry knowledge",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "architecture_score": "number",
+    "pattern_evaluation": "string",
+    "scalability_assessment": "string",
+    "best_practices_alignment": "string",
+    "technical_debt_analysis": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "architecture_score": 8,
+    "pattern_evaluation": "Event-driven architecture with CQRS pattern - well-suited for the read-heavy workload described",
+    "scalability_assessment": "Horizontal scaling supported via stateless service design. Auto-scaling policies should target 70% CPU utilization.",
+    "best_practices_alignment": "Aligns with 12-factor app principles. Consider adding distributed tracing (OpenTelemetry) for observability.",
+    "technical_debt_analysis": "Minimal new tech debt. Legacy API compatibility layer adds some complexity but is acceptable short-term.",
+    "recommendation": "Strong architectural fit. Proceed with implementation, prioritizing observability setup in parallel."
+  }
+}

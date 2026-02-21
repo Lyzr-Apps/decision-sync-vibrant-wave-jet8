@@ -1,0 +1,24 @@
+{
+  "agent_name": "Cost Optimization Agent",
+  "agent_id": "69995800cfb4f05aa49ea8a1",
+  "description": "Analyzes cost implications, resource utilization, and financial trade-offs using real-time cloud pricing data",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "cost_impact_score": "number",
+    "current_cost_estimate": "string",
+    "projected_cost_estimate": "string",
+    "optimization_opportunities": "string",
+    "roi_analysis": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "cost_impact_score": 4,
+    "current_cost_estimate": "$12,500/month for existing RDS Multi-AZ setup",
+    "projected_cost_estimate": "$8,200/month with Aurora Serverless v2 (34% reduction)",
+    "optimization_opportunities": "1) Use reserved instances for baseline load. 2) Enable auto-scaling for variable workloads. 3) Consolidate read replicas.",
+    "roi_analysis": "Break-even in 3 months. Annual savings of ~$51,600. Migration cost estimated at $15,000 one-time.",
+    "recommendation": "Proceed with migration - strong cost savings with acceptable migration overhead"
+  }
+}

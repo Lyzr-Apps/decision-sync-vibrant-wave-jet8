@@ -1,0 +1,24 @@
+{
+  "agent_name": "Risk Analysis Agent",
+  "agent_id": "6999580093fc697812ccaedd",
+  "description": "Evaluates failure modes, blast radius, rollback complexity, and operational risk of the proposed decision",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "risk_score": "number",
+    "failure_modes": "string",
+    "blast_radius": "string",
+    "rollback_complexity": "string",
+    "mitigation_strategies": "string",
+    "overall_assessment": "string"
+  },
+  "example_response": {
+    "risk_score": 7,
+    "failure_modes": "Database migration failure (HIGH), Network partition during cutover (MEDIUM), Configuration drift (LOW)",
+    "blast_radius": "All downstream services dependent on the primary database cluster - approximately 12 microservices",
+    "rollback_complexity": "MEDIUM - requires database snapshot restore and DNS failback, estimated 15-30 minutes downtime",
+    "mitigation_strategies": "1) Run migration in shadow mode first. 2) Implement circuit breakers. 3) Stage rollback snapshots before cutover.",
+    "overall_assessment": "Moderate-high risk operation requiring careful planning and staged rollout with monitoring gates"
+  }
+}

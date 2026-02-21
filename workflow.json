@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query / Command", "nodeCategory": "input"},
+    {"id": "decision_orchestrator", "type": "Agent", "label": "Decision Orchestrator Manager", "nodeCategory": "agent"},
+    {"id": "risk_analysis", "type": "Agent", "label": "Risk Analysis Agent", "nodeCategory": "agent"},
+    {"id": "cost_optimization", "type": "Agent", "label": "Cost Optimization Agent", "nodeCategory": "agent"},
+    {"id": "architecture_strategy", "type": "Agent", "label": "Architecture Strategy Agent", "nodeCategory": "agent"},
+    {"id": "verification_pipeline", "type": "Agent", "label": "Verification Pipeline Agent", "nodeCategory": "agent"},
+    {"id": "alexa_controller", "type": "Agent", "label": "Alexa Cloud Controller Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Decision Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "decision_orchestrator"},
+    {"source": "decision_orchestrator", "target": "risk_analysis"},
+    {"source": "decision_orchestrator", "target": "cost_optimization"},
+    {"source": "decision_orchestrator", "target": "architecture_strategy"},
+    {"source": "risk_analysis", "target": "output_node"},
+    {"source": "cost_optimization", "target": "output_node"},
+    {"source": "architecture_strategy", "target": "output_node"},
+    {"source": "input_node", "target": "verification_pipeline"},
+    {"source": "input_node", "target": "alexa_controller"},
+    {"source": "verification_pipeline", "target": "output_node"},
+    {"source": "alexa_controller", "target": "output_node"}
+  ]
+}

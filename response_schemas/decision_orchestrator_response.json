@@ -1,0 +1,30 @@
+{
+  "agent_name": "Decision Orchestrator",
+  "agent_id": "69995828fc4ac560ff186435",
+  "description": "Coordinates three analysis sub-agents, aggregates their outputs into a synthesized final decision with confidence score and trade-off summary",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendation": "string",
+    "confidence_score": "number",
+    "decision_type": "string",
+    "risk_summary": "string",
+    "cost_impact": "string",
+    "architecture_notes": "string",
+    "trade_offs": "string",
+    "conditions": "string",
+    "dissenting_views": "string"
+  },
+  "example_response": {
+    "recommendation": "CONDITIONAL - Proceed with database migration but implement staged rollout with monitoring gates",
+    "confidence_score": 78,
+    "decision_type": "Infrastructure Migration",
+    "risk_summary": "Moderate risk (7/10) - primary concerns are migration failure and downstream service disruption",
+    "cost_impact": "Positive - 34% cost reduction ($51,600/year savings) with 3-month break-even",
+    "architecture_notes": "Strong fit (8/10) - aligns with cloud-native principles and supports horizontal scaling",
+    "trade_offs": "Short-term risk and migration effort vs long-term cost savings and improved scalability",
+    "conditions": "1) Complete shadow migration test. 2) Set up rollback snapshots. 3) Schedule during maintenance window.",
+    "dissenting_views": "Risk agent recommends more conservative timeline; cost and architecture agents favor faster execution"
+  }
+}
